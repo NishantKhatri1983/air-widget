@@ -3,6 +3,12 @@
 Every version is tagged (`vX.Y`). To go back to one: `git checkout vX.Y`. Prebuilt APKs: `apk/` and the GitHub releases
 (not every version has one; any version can be rebuilt from its tag). Newest first.
 
+## v2.1 (2026-11-30)
+- Other apps on the phone can read the current reading: a small read-only content provider
+  (`content://com.nishant.airwidget.reading/current`) publishes the device name, temperature, humidity, AQI, PM2.5,
+  on/off and when the reading was taken. No account, token or device id is exposed.
+- The purifier sheet can be opened from another app (the sheet itself stays private; a tiny exported trampoline
+  starts it). Used by Tapo Hub to put an air-quality card next to its temperature sensors.
 ## v1.9 (2026-11-27)
 - The Turbo button is orange only while the Smart fan is really running in Turbo; with Smart fan off it is grey.
 - Tapping Turbo with Smart fan off always switches Turbo on and starts Smart fan (if the purifier is on).
